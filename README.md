@@ -11,7 +11,7 @@ I want to know when we can trust what an AI system is doing: whether a monitor w
 
 ### Research
 - [Watch What a Change Can Do: early warning for attacks on open-source projects](https://github.com/gowrish-kumar-61/agentwatch) · Apart Research Rogue AI sprint, Dec 2026 · [paper](https://gowrish-kumar-61.github.io/research/watch-what-a-change-can-do.pdf)
-- [Collusion monitors in agent swarms](https://github.com/gowrish-kumar-61/copies-look-like-colluders-swarm) · Apart Research Swarm Alignment Hackathon, Nov 2026 · [paper](https://gowrish-kumar-61.github.io/research/copies-look-like-colluders-swarm.pdf)
+- [Collusion monitors in agent swarms](https://github.com/gowrish-kumar-61/copies-look-like-colluders-swarm) · Apart Research Swarm Alignment Hackathon (top 10% of 437), Nov 2026 · [paper](https://gowrish-kumar-61.github.io/research/copies-look-like-colluders-swarm.pdf)
 - [Action-only collusion detection for LLM agents](https://github.com/gowrish-kumar-61/copies-look-like-colluders) · Apart Research AI Collusion Sprint, Oct 2026 · [paper](https://gowrish-kumar-61.github.io/research/copies-look-like-colluders.pdf)
 - [GPT-2 interpretability pipeline](https://github.com/gowrish-kumar-61/mechanistic-interp-gpt2) · GPT-2 in pure PyTorch with activation caching and patching; finds induction heads in GPT-2 Medium
 
