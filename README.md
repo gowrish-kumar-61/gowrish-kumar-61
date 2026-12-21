@@ -20,4 +20,4 @@ Mechanistic Interpretability · Red Teaming · Multi-agent oversight and AI cont
 
 Working toward a PhD in alignment and interpretability. Open to research collaborations, internships and fellowships.
 
-[Website](https://gowrish-kumar-61.github.io) · [CV](https://gowrish-kumar-61.github.io/cv.pdf) · [X](https://x.com/Gowrishkumar23) · [LinkedIn](https://www.linkedin.com/in/gowrish-kumar-reddy-ab1a0132b) · [Hugging Face](https://huggingface.co/gowrishkumar)
+[Website](https://gowrish-kumar-61.github.io) · [CV](https://gowrish-kumar-61.github.io/cv.pdf) · [X](https://x.com/Gowrishkumar23) · [LinkedIn](https://www.linkedin.com/in/gowrish-kumar-reddy-vayyala-ab1a0132b) · [Hugging Face](https://huggingface.co/gowrishkumar)
