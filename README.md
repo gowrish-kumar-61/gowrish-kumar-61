@@ -1,6 +1,6 @@
 # Gowrish Kumar Reddy
 
-AI safety research: interpretability, multi-agent oversight, and LLM evaluation.
+AI safety researcher: Mechanistic Interpretability, Red Teaming, AI Alignment & Safety.
 B.Tech CSE (AI/ML) at SRM Institute of Science and Technology, Chennai (2028).
 
 I want to know when we can trust what an AI system is doing: whether a monitor watching a swarm of agents is right, whether an evaluation measures what it claims, and what a model is computing inside.
